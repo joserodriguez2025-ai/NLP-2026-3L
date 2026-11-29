@@ -1,0 +1,775 @@
+[
+  {
+    "track_id": 1,
+    "timestamp_inicio": "00:00:00",
+    "timestamp_fin": "00:00:00",
+    "tipo_vehiculo": "auto",
+    "confianza_tipo": 0.94,
+    "marca_modelo_crudo": "tesla_model_s_sedan_2012",
+    "confianza_marca_modelo": 0.27,
+    "estado_visual": null,
+    "confianza_estado_visual": null,
+    "texto_ocr_crudo": null,
+    "confianza_ocr": null,
+    "ruta_crop_vehiculo": "../ProyectoCV/F_ProyectoCV-Evidencias_Manuel.pdf#attachment=cv_15067308_vehiculo_1.jpg",
+    "ruta_crop_placa": null,
+    "n_frames": 4,
+    "t_inicio_seg": 0.0,
+    "t_fin_seg": 0.2,
+    "duracion_segundos": 0.267,
+    "cuadro_inicio": 0,
+    "cuadro_fin": 3,
+    "fps_analisis": 15.0,
+    "fragmentos_fusionados": 1,
+    "fraccion_horizontal_inicio": 0.181,
+    "fraccion_horizontal_fin": 0.083,
+    "desplazamiento_px": 189.59,
+    "preprocesamiento_placa": [],
+    "region_placa_ocr": null,
+    "confianza_region_placa": null,
+    "marca_modelo_confianza_suficiente": false,
+    "fuente": "15067308_2560_1440_30fps.mp4",
+    "tramos_visibles": [
+      [
+        0,
+        3
+      ]
+    ],
+    "ruta_video_procesado": "S_ProyectoCV-video_procesado_Manuel.mp4",
+    "archivo_json_cv": "S_ProyectoCV-1_vision_crudo_Manuel.json"
+  },
+  {
+    "track_id": 2,
+    "timestamp_inicio": "00:00:00",
+    "timestamp_fin": "00:00:05",
+    "tipo_vehiculo": "autobus",
+    "confianza_tipo": 0.93,
+    "marca_modelo_crudo": null,
+    "confianza_marca_modelo": null,
+    "estado_visual": null,
+    "confianza_estado_visual": null,
+    "texto_ocr_crudo": "C1917",
+    "confianza_ocr": 1.0,
+    "ruta_crop_vehiculo": "../ProyectoCV/F_ProyectoCV-Evidencias_Manuel.pdf#attachment=cv_15067308_vehiculo_2.jpg",
+    "ruta_crop_placa": "../ProyectoCV/F_ProyectoCV-Evidencias_Manuel.pdf#attachment=cv_15067308_placa_2.jpg",
+    "n_frames": 79,
+    "t_inicio_seg": 0.0,
+    "t_fin_seg": 5.2,
+    "duracion_segundos": 5.267,
+    "cuadro_inicio": 0,
+    "cuadro_fin": 78,
+    "fps_analisis": 15.0,
+    "fragmentos_fusionados": 1,
+    "fraccion_horizontal_inicio": 0.66,
+    "fraccion_horizontal_fin": 0.159,
+    "desplazamiento_px": 1158.88,
+    "preprocesamiento_placa": [],
+    "region_placa_ocr": "Norway",
+    "confianza_region_placa": 1.0,
+    "fuente": "15067308_2560_1440_30fps.mp4",
+    "tramos_visibles": [
+      [
+        0,
+        78
+      ]
+    ],
+    "ruta_video_procesado": "S_ProyectoCV-video_procesado_Manuel.mp4",
+    "marca_modelo_confianza_suficiente": false,
+    "revision_manual": {
+      "estado": "descartar",
+      "lectura_confirmada": "",
+      "motivo": "El recorte corresponde a la rotulación amarilla del autobús.",
+      "id_canonico": 2
+    },
+    "archivo_json_cv": "S_ProyectoCV-1_vision_crudo_Manuel.json"
+  },
+  {
+    "track_id": 3,
+    "timestamp_inicio": "00:00:00",
+    "timestamp_fin": "00:00:01",
+    "tipo_vehiculo": "auto",
+    "confianza_tipo": 0.85,
+    "marca_modelo_crudo": "bmw_m3_coupe_2012",
+    "confianza_marca_modelo": 0.2,
+    "estado_visual": null,
+    "confianza_estado_visual": null,
+    "texto_ocr_crudo": "1444",
+    "confianza_ocr": 0.21,
+    "ruta_crop_vehiculo": "../ProyectoCV/F_ProyectoCV-Evidencias_Manuel.pdf#attachment=cv_15067308_vehiculo_3.jpg",
+    "ruta_crop_placa": "../ProyectoCV/F_ProyectoCV-Evidencias_Manuel.pdf#attachment=cv_15067308_placa_3.jpg",
+    "n_frames": 26,
+    "t_inicio_seg": 0.0,
+    "t_fin_seg": 1.667,
+    "duracion_segundos": 1.733,
+    "cuadro_inicio": 0,
+    "cuadro_fin": 25,
+    "fps_analisis": 15.0,
+    "fragmentos_fusionados": 1,
+    "fraccion_horizontal_inicio": 0.953,
+    "fraccion_horizontal_fin": 0.848,
+    "desplazamiento_px": 224.85,
+    "preprocesamiento_placa": [
+      "iluminacion(brillo=77)"
+    ],
+    "region_placa_ocr": "Guernsey",
+    "confianza_region_placa": 0.39,
+    "marca_modelo_confianza_suficiente": false,
+    "fuente": "15067308_2560_1440_30fps.mp4",
+    "tramos_visibles": [
+      [
+        0,
+        25
+      ]
+    ],
+    "ruta_video_procesado": "S_ProyectoCV-video_procesado_Manuel.mp4",
+    "revision_manual": {
+      "estado": "pendiente",
+      "lectura_confirmada": "",
+      "motivo": "El desenfoque impide transcribir el recorte con independencia.",
+      "id_canonico": 3
+    },
+    "archivo_json_cv": "S_ProyectoCV-1_vision_crudo_Manuel.json"
+  },
+  {
+    "track_id": 4,
+    "timestamp_inicio": "00:00:00",
+    "timestamp_fin": "00:00:09",
+    "tipo_vehiculo": "camion",
+    "confianza_tipo": 0.73,
+    "marca_modelo_crudo": "mercedes_benz_sprinter_van_2012",
+    "confianza_marca_modelo": 0.5,
+    "estado_visual": null,
+    "confianza_estado_visual": null,
+    "texto_ocr_crudo": "34DNA073",
+    "confianza_ocr": 1.0,
+    "ruta_crop_vehiculo": "../ProyectoCV/F_ProyectoCV-Evidencias_Manuel.pdf#attachment=cv_15067308_vehiculo_4.jpg",
+    "ruta_crop_placa": "../ProyectoCV/F_ProyectoCV-Evidencias_Manuel.pdf#attachment=cv_15067308_placa_4.jpg",
+    "n_frames": 128,
+    "t_inicio_seg": 0.333,
+    "t_fin_seg": 9.133,
+    "duracion_segundos": 8.533,
+    "cuadro_inicio": 5,
+    "cuadro_fin": 137,
+    "fps_analisis": 15.0,
+    "fragmentos_fusionados": 1,
+    "fraccion_horizontal_inicio": 0.69,
+    "fraccion_horizontal_fin": 0.208,
+    "desplazamiento_px": 326.05,
+    "preprocesamiento_placa": [
+      "iluminacion(brillo=55)"
+    ],
+    "region_placa_ocr": "Turkey",
+    "confianza_region_placa": 1.0,
+    "marca_modelo_confianza_suficiente": false,
+    "fuente": "15067308_2560_1440_30fps.mp4",
+    "tramos_visibles": [
+      [
+        5,
+        28
+      ],
+      [
+        30,
+        32
+      ],
+      [
+        34,
+        48
+      ],
+      [
+        50,
+        57
+      ],
+      [
+        59,
+        65
+      ],
+      [
+        67,
+        137
+      ]
+    ],
+    "ruta_video_procesado": "S_ProyectoCV-video_procesado_Manuel.mp4",
+    "revision_manual": {
+      "estado": "aceptar",
+      "lectura_confirmada": "34DNA073",
+      "motivo": "La serie se lee en el recorte de la furgoneta.",
+      "id_canonico": 4
+    },
+    "archivo_json_cv": "S_ProyectoCV-1_vision_crudo_Manuel.json"
+  },
+  {
+    "track_id": 5,
+    "timestamp_inicio": "00:00:02",
+    "timestamp_fin": "00:00:09",
+    "tipo_vehiculo": "autobus",
+    "confianza_tipo": 0.68,
+    "marca_modelo_crudo": null,
+    "confianza_marca_modelo": null,
+    "estado_visual": null,
+    "confianza_estado_visual": null,
+    "texto_ocr_crudo": "34M7943",
+    "confianza_ocr": 0.85,
+    "ruta_crop_vehiculo": "../ProyectoCV/F_ProyectoCV-Evidencias_Manuel.pdf#attachment=cv_15067308_vehiculo_5.jpg",
+    "ruta_crop_placa": "../ProyectoCV/F_ProyectoCV-Evidencias_Manuel.pdf#attachment=cv_15067308_placa_5.jpg",
+    "n_frames": 87,
+    "t_inicio_seg": 2.533,
+    "t_fin_seg": 9.4,
+    "duracion_segundos": 5.8,
+    "cuadro_inicio": 38,
+    "cuadro_fin": 141,
+    "fps_analisis": 15.0,
+    "fragmentos_fusionados": 1,
+    "fraccion_horizontal_inicio": 0.692,
+    "fraccion_horizontal_fin": 0.1,
+    "desplazamiento_px": 370.98,
+    "preprocesamiento_placa": [],
+    "region_placa_ocr": "Turkey",
+    "confianza_region_placa": 1.0,
+    "fuente": "15067308_2560_1440_30fps.mp4",
+    "tramos_visibles": [
+      [
+        38,
+        61
+      ],
+      [
+        63,
+        86
+      ],
+      [
+        88,
+        121
+      ],
+      [
+        136,
+        136
+      ],
+      [
+        138,
+        141
+      ]
+    ],
+    "ruta_video_procesado": "S_ProyectoCV-video_procesado_Manuel.mp4",
+    "marca_modelo_confianza_suficiente": false,
+    "revision_manual": {
+      "estado": "pendiente",
+      "lectura_confirmada": "",
+      "motivo": "La resolución del recorte impide validar la serie completa.",
+      "id_canonico": 5
+    },
+    "archivo_json_cv": "S_ProyectoCV-1_vision_crudo_Manuel.json"
+  },
+  {
+    "track_id": 6,
+    "timestamp_inicio": "00:00:02",
+    "timestamp_fin": "00:00:04",
+    "tipo_vehiculo": "auto",
+    "confianza_tipo": 0.41,
+    "marca_modelo_crudo": null,
+    "confianza_marca_modelo": null,
+    "estado_visual": null,
+    "confianza_estado_visual": null,
+    "texto_ocr_crudo": null,
+    "confianza_ocr": null,
+    "ruta_crop_vehiculo": "../ProyectoCV/F_ProyectoCV-Evidencias_Manuel.pdf#attachment=cv_15067308_vehiculo_6.jpg",
+    "ruta_crop_placa": null,
+    "n_frames": 4,
+    "t_inicio_seg": 2.6,
+    "t_fin_seg": 4.467,
+    "duracion_segundos": 0.267,
+    "cuadro_inicio": 39,
+    "cuadro_fin": 67,
+    "fps_analisis": 15.0,
+    "fragmentos_fusionados": 1,
+    "fraccion_horizontal_inicio": 0.705,
+    "fraccion_horizontal_fin": 0.706,
+    "desplazamiento_px": 13.55,
+    "preprocesamiento_placa": [],
+    "region_placa_ocr": null,
+    "confianza_region_placa": null,
+    "fuente": "15067308_2560_1440_30fps.mp4",
+    "tramos_visibles": [
+      [
+        39,
+        39
+      ],
+      [
+        65,
+        67
+      ]
+    ],
+    "ruta_video_procesado": "S_ProyectoCV-video_procesado_Manuel.mp4",
+    "marca_modelo_confianza_suficiente": false,
+    "archivo_json_cv": "S_ProyectoCV-1_vision_crudo_Manuel.json"
+  },
+  {
+    "track_id": 7,
+    "timestamp_inicio": "00:00:02",
+    "timestamp_fin": "00:00:04",
+    "tipo_vehiculo": "auto",
+    "confianza_tipo": 0.68,
+    "marca_modelo_crudo": null,
+    "confianza_marca_modelo": null,
+    "estado_visual": null,
+    "confianza_estado_visual": null,
+    "texto_ocr_crudo": null,
+    "confianza_ocr": null,
+    "ruta_crop_vehiculo": "../ProyectoCV/F_ProyectoCV-Evidencias_Manuel.pdf#attachment=cv_15067308_vehiculo_7.jpg",
+    "ruta_crop_placa": null,
+    "n_frames": 34,
+    "t_inicio_seg": 2.667,
+    "t_fin_seg": 4.867,
+    "duracion_segundos": 2.267,
+    "cuadro_inicio": 40,
+    "cuadro_fin": 73,
+    "fps_analisis": 15.0,
+    "fragmentos_fusionados": 1,
+    "fraccion_horizontal_inicio": 0.804,
+    "fraccion_horizontal_fin": 0.806,
+    "desplazamiento_px": 23.46,
+    "preprocesamiento_placa": [],
+    "region_placa_ocr": null,
+    "confianza_region_placa": null,
+    "fuente": "15067308_2560_1440_30fps.mp4",
+    "tramos_visibles": [
+      [
+        40,
+        73
+      ]
+    ],
+    "ruta_video_procesado": "S_ProyectoCV-video_procesado_Manuel.mp4",
+    "marca_modelo_confianza_suficiente": false,
+    "archivo_json_cv": "S_ProyectoCV-1_vision_crudo_Manuel.json"
+  },
+  {
+    "track_id": 8,
+    "timestamp_inicio": "00:00:04",
+    "timestamp_fin": "00:00:12",
+    "tipo_vehiculo": "auto",
+    "confianza_tipo": 0.65,
+    "marca_modelo_crudo": "mitsubishi_lancer_sedan_2012",
+    "confianza_marca_modelo": 0.07,
+    "estado_visual": null,
+    "confianza_estado_visual": null,
+    "texto_ocr_crudo": "34HK7804",
+    "confianza_ocr": 1.0,
+    "ruta_crop_vehiculo": "../ProyectoCV/F_ProyectoCV-Evidencias_Manuel.pdf#attachment=cv_15067308_vehiculo_8.jpg",
+    "ruta_crop_placa": "../ProyectoCV/F_ProyectoCV-Evidencias_Manuel.pdf#attachment=cv_15067308_placa_8.jpg",
+    "n_frames": 116,
+    "t_inicio_seg": 4.0,
+    "t_fin_seg": 12.2,
+    "duracion_segundos": 7.733,
+    "cuadro_inicio": 60,
+    "cuadro_fin": 183,
+    "fps_analisis": 15.0,
+    "fragmentos_fusionados": 2,
+    "fraccion_horizontal_inicio": 0.751,
+    "fraccion_horizontal_fin": 0.18,
+    "desplazamiento_px": 319.71,
+    "preprocesamiento_placa": [
+      "iluminacion(brillo=89)"
+    ],
+    "region_placa_ocr": "Turkey",
+    "confianza_region_placa": 1.0,
+    "marca_modelo_confianza_suficiente": false,
+    "fuente": "15067308_2560_1440_30fps.mp4",
+    "tramos_visibles": [
+      [
+        60,
+        67
+      ],
+      [
+        71,
+        75
+      ],
+      [
+        80,
+        82
+      ],
+      [
+        84,
+        183
+      ]
+    ],
+    "ruta_video_procesado": "S_ProyectoCV-video_procesado_Manuel.mp4",
+    "revision_manual": {
+      "estado": "aceptar",
+      "lectura_confirmada": "34HK7804",
+      "motivo": "La serie coincide con la placa del vehículo gris.",
+      "id_canonico": 8
+    },
+    "archivo_json_cv": "S_ProyectoCV-1_vision_crudo_Manuel.json"
+  },
+  {
+    "track_id": 9,
+    "timestamp_inicio": "00:00:06",
+    "timestamp_fin": "00:00:09",
+    "tipo_vehiculo": "auto",
+    "confianza_tipo": 0.63,
+    "marca_modelo_crudo": null,
+    "confianza_marca_modelo": null,
+    "estado_visual": null,
+    "confianza_estado_visual": null,
+    "texto_ocr_crudo": null,
+    "confianza_ocr": null,
+    "ruta_crop_vehiculo": "../ProyectoCV/F_ProyectoCV-Evidencias_Manuel.pdf#attachment=cv_15067308_vehiculo_9.jpg",
+    "ruta_crop_placa": null,
+    "n_frames": 48,
+    "t_inicio_seg": 6.133,
+    "t_fin_seg": 9.267,
+    "duracion_segundos": 3.2,
+    "cuadro_inicio": 92,
+    "cuadro_fin": 139,
+    "fps_analisis": 15.0,
+    "fragmentos_fusionados": 1,
+    "fraccion_horizontal_inicio": 0.808,
+    "fraccion_horizontal_fin": 0.787,
+    "desplazamiento_px": 21.65,
+    "preprocesamiento_placa": [],
+    "region_placa_ocr": null,
+    "confianza_region_placa": null,
+    "fuente": "15067308_2560_1440_30fps.mp4",
+    "tramos_visibles": [
+      [
+        92,
+        139
+      ]
+    ],
+    "ruta_video_procesado": "S_ProyectoCV-video_procesado_Manuel.mp4",
+    "marca_modelo_confianza_suficiente": false,
+    "archivo_json_cv": "S_ProyectoCV-1_vision_crudo_Manuel.json"
+  },
+  {
+    "track_id": 10,
+    "timestamp_inicio": "00:00:06",
+    "timestamp_fin": "00:00:13",
+    "tipo_vehiculo": "auto",
+    "confianza_tipo": 0.75,
+    "marca_modelo_crudo": "bmw_m6_convertible_2010",
+    "confianza_marca_modelo": 0.13,
+    "estado_visual": null,
+    "confianza_estado_visual": null,
+    "texto_ocr_crudo": "07BOE833",
+    "confianza_ocr": 1.0,
+    "ruta_crop_vehiculo": "../ProyectoCV/F_ProyectoCV-Evidencias_Manuel.pdf#attachment=cv_15067308_vehiculo_10.jpg",
+    "ruta_crop_placa": "../ProyectoCV/F_ProyectoCV-Evidencias_Manuel.pdf#attachment=cv_15067308_placa_10.jpg",
+    "n_frames": 96,
+    "t_inicio_seg": 6.533,
+    "t_fin_seg": 13.333,
+    "duracion_segundos": 6.4,
+    "cuadro_inicio": 98,
+    "cuadro_fin": 200,
+    "fps_analisis": 15.0,
+    "fragmentos_fusionados": 1,
+    "fraccion_horizontal_inicio": 0.744,
+    "fraccion_horizontal_fin": 0.498,
+    "desplazamiento_px": 161.57,
+    "preprocesamiento_placa": [
+      "iluminacion(brillo=82)"
+    ],
+    "region_placa_ocr": "Turkey",
+    "confianza_region_placa": 1.0,
+    "marca_modelo_confianza_suficiente": false,
+    "fuente": "15067308_2560_1440_30fps.mp4",
+    "tramos_visibles": [
+      [
+        98,
+        101
+      ],
+      [
+        109,
+        200
+      ]
+    ],
+    "ruta_video_procesado": "S_ProyectoCV-video_procesado_Manuel.mp4",
+    "revision_manual": {
+      "estado": "aceptar",
+      "lectura_confirmada": "07BOE833",
+      "motivo": "El recorte y la carrocería blanca coinciden con los del ID 13.",
+      "id_canonico": 10
+    },
+    "archivo_json_cv": "S_ProyectoCV-1_vision_crudo_Manuel.json"
+  },
+  {
+    "track_id": 11,
+    "timestamp_inicio": "00:00:08",
+    "timestamp_fin": "00:00:23",
+    "tipo_vehiculo": "autobus",
+    "confianza_tipo": 0.82,
+    "marca_modelo_crudo": null,
+    "confianza_marca_modelo": null,
+    "estado_visual": null,
+    "confianza_estado_visual": null,
+    "texto_ocr_crudo": "34HO3557",
+    "confianza_ocr": 1.0,
+    "ruta_crop_vehiculo": "../ProyectoCV/F_ProyectoCV-Evidencias_Manuel.pdf#attachment=cv_15067308_vehiculo_11.jpg",
+    "ruta_crop_placa": "../ProyectoCV/F_ProyectoCV-Evidencias_Manuel.pdf#attachment=cv_15067308_placa_11.jpg",
+    "n_frames": 228,
+    "t_inicio_seg": 8.133,
+    "t_fin_seg": 23.867,
+    "duracion_segundos": 15.2,
+    "cuadro_inicio": 122,
+    "cuadro_fin": 358,
+    "fps_analisis": 15.0,
+    "fragmentos_fusionados": 2,
+    "fraccion_horizontal_inicio": 0.743,
+    "fraccion_horizontal_fin": 0.241,
+    "desplazamiento_px": 394.06,
+    "preprocesamiento_placa": [],
+    "region_placa_ocr": "Turkey",
+    "confianza_region_placa": 1.0,
+    "fuente": "15067308_2560_1440_30fps.mp4",
+    "tramos_visibles": [
+      [
+        122,
+        122
+      ],
+      [
+        124,
+        125
+      ],
+      [
+        127,
+        145
+      ],
+      [
+        147,
+        166
+      ],
+      [
+        168,
+        208
+      ],
+      [
+        214,
+        358
+      ]
+    ],
+    "ruta_video_procesado": "S_ProyectoCV-video_procesado_Manuel.mp4",
+    "marca_modelo_confianza_suficiente": false,
+    "revision_manual": {
+      "estado": "aceptar",
+      "lectura_confirmada": "34HO3557",
+      "motivo": "La serie se distingue en el frontal del autobús amarillo.",
+      "id_canonico": 11
+    },
+    "archivo_json_cv": "S_ProyectoCV-1_vision_crudo_Manuel.json"
+  },
+  {
+    "track_id": 12,
+    "timestamp_inicio": "00:00:10",
+    "timestamp_fin": "00:00:17",
+    "tipo_vehiculo": "auto",
+    "confianza_tipo": 0.5,
+    "marca_modelo_crudo": null,
+    "confianza_marca_modelo": null,
+    "estado_visual": null,
+    "confianza_estado_visual": null,
+    "texto_ocr_crudo": null,
+    "confianza_ocr": null,
+    "ruta_crop_vehiculo": "../ProyectoCV/F_ProyectoCV-Evidencias_Manuel.pdf#attachment=cv_15067308_vehiculo_12.jpg",
+    "ruta_crop_placa": null,
+    "n_frames": 98,
+    "t_inicio_seg": 10.4,
+    "t_fin_seg": 17.6,
+    "duracion_segundos": 6.533,
+    "cuadro_inicio": 156,
+    "cuadro_fin": 264,
+    "fps_analisis": 15.0,
+    "fragmentos_fusionados": 1,
+    "fraccion_horizontal_inicio": 0.814,
+    "fraccion_horizontal_fin": 0.775,
+    "desplazamiento_px": 32.03,
+    "preprocesamiento_placa": [],
+    "region_placa_ocr": null,
+    "confianza_region_placa": null,
+    "fuente": "15067308_2560_1440_30fps.mp4",
+    "tramos_visibles": [
+      [
+        156,
+        207
+      ],
+      [
+        209,
+        209
+      ],
+      [
+        212,
+        214
+      ],
+      [
+        216,
+        227
+      ],
+      [
+        229,
+        245
+      ],
+      [
+        248,
+        248
+      ],
+      [
+        250,
+        253
+      ],
+      [
+        255,
+        258
+      ],
+      [
+        260,
+        260
+      ],
+      [
+        262,
+        264
+      ]
+    ],
+    "ruta_video_procesado": "S_ProyectoCV-video_procesado_Manuel.mp4",
+    "marca_modelo_confianza_suficiente": false,
+    "archivo_json_cv": "S_ProyectoCV-1_vision_crudo_Manuel.json"
+  },
+  {
+    "track_id": 13,
+    "timestamp_inicio": "00:00:11",
+    "timestamp_fin": "00:00:14",
+    "tipo_vehiculo": "auto",
+    "confianza_tipo": 0.96,
+    "marca_modelo_crudo": "bmw_m6_convertible_2010",
+    "confianza_marca_modelo": 0.08,
+    "estado_visual": null,
+    "confianza_estado_visual": null,
+    "texto_ocr_crudo": "34HK7804",
+    "confianza_ocr": 1.0,
+    "ruta_crop_vehiculo": "../ProyectoCV/F_ProyectoCV-Evidencias_Manuel.pdf#attachment=cv_15067308_vehiculo_13.jpg",
+    "ruta_crop_placa": "../ProyectoCV/F_ProyectoCV-Evidencias_Manuel.pdf#attachment=cv_15067308_placa_13.jpg",
+    "n_frames": 11,
+    "t_inicio_seg": 11.6,
+    "t_fin_seg": 14.0,
+    "duracion_segundos": 0.733,
+    "cuadro_inicio": 174,
+    "cuadro_fin": 210,
+    "fps_analisis": 15.0,
+    "fragmentos_fusionados": 1,
+    "fraccion_horizontal_inicio": 0.422,
+    "fraccion_horizontal_fin": 0.145,
+    "desplazamiento_px": 572.15,
+    "preprocesamiento_placa": [
+      "iluminacion(brillo=69)"
+    ],
+    "region_placa_ocr": "Turkey",
+    "confianza_region_placa": 1.0,
+    "marca_modelo_confianza_suficiente": false,
+    "fuente": "15067308_2560_1440_30fps.mp4",
+    "tramos_visibles": [
+      [
+        174,
+        174
+      ],
+      [
+        201,
+        210
+      ]
+    ],
+    "ruta_video_procesado": "S_ProyectoCV-video_procesado_Manuel.mp4",
+    "revision_manual": {
+      "estado": "fusionar",
+      "lectura_confirmada": "07BOE833",
+      "motivo": "El recorte muestra la placa del ID 10. El OCR aporta la serie del ID 8.",
+      "id_canonico": 10
+    },
+    "archivo_json_cv": "S_ProyectoCV-1_vision_crudo_Manuel.json"
+  },
+  {
+    "track_id": 14,
+    "timestamp_inicio": "00:00:12",
+    "timestamp_fin": "00:00:14",
+    "tipo_vehiculo": "auto",
+    "confianza_tipo": 0.84,
+    "marca_modelo_crudo": "ford_focus_sedan_2007",
+    "confianza_marca_modelo": 0.06,
+    "estado_visual": null,
+    "confianza_estado_visual": null,
+    "texto_ocr_crudo": "48K1756",
+    "confianza_ocr": 0.59,
+    "ruta_crop_vehiculo": "../ProyectoCV/F_ProyectoCV-Evidencias_Manuel.pdf#attachment=cv_15067308_vehiculo_14.jpg",
+    "ruta_crop_placa": "../ProyectoCV/F_ProyectoCV-Evidencias_Manuel.pdf#attachment=cv_15067308_placa_14.jpg",
+    "n_frames": 40,
+    "t_inicio_seg": 12.2,
+    "t_fin_seg": 14.8,
+    "duracion_segundos": 2.667,
+    "cuadro_inicio": 183,
+    "cuadro_fin": 222,
+    "fps_analisis": 15.0,
+    "fragmentos_fusionados": 1,
+    "fraccion_horizontal_inicio": 0.681,
+    "fraccion_horizontal_fin": 0.121,
+    "desplazamiento_px": 790.58,
+    "preprocesamiento_placa": [],
+    "region_placa_ocr": "Turkey",
+    "confianza_region_placa": 0.91,
+    "marca_modelo_confianza_suficiente": false,
+    "fuente": "15067308_2560_1440_30fps.mp4",
+    "tramos_visibles": [
+      [
+        183,
+        222
+      ]
+    ],
+    "ruta_video_procesado": "S_ProyectoCV-video_procesado_Manuel.mp4",
+    "revision_manual": {
+      "estado": "pendiente",
+      "lectura_confirmada": "",
+      "motivo": "La placa no se puede leer de manera fiable en el recorte.",
+      "id_canonico": 14
+    },
+    "archivo_json_cv": "S_ProyectoCV-1_vision_crudo_Manuel.json"
+  },
+  {
+    "track_id": 15,
+    "timestamp_inicio": "00:00:13",
+    "timestamp_fin": "00:00:15",
+    "tipo_vehiculo": "auto",
+    "confianza_tipo": 0.37,
+    "marca_modelo_crudo": null,
+    "confianza_marca_modelo": null,
+    "estado_visual": null,
+    "confianza_estado_visual": null,
+    "texto_ocr_crudo": null,
+    "confianza_ocr": null,
+    "ruta_crop_vehiculo": "../ProyectoCV/F_ProyectoCV-Evidencias_Manuel.pdf#attachment=cv_15067308_vehiculo_15.jpg",
+    "ruta_crop_placa": null,
+    "n_frames": 25,
+    "t_inicio_seg": 13.067,
+    "t_fin_seg": 15.133,
+    "duracion_segundos": 1.667,
+    "cuadro_inicio": 196,
+    "cuadro_fin": 227,
+    "fps_analisis": 15.0,
+    "fragmentos_fusionados": 1,
+    "fraccion_horizontal_inicio": 0.7,
+    "fraccion_horizontal_fin": 0.687,
+    "desplazamiento_px": 18.08,
+    "preprocesamiento_placa": [],
+    "region_placa_ocr": null,
+    "confianza_region_placa": null,
+    "fuente": "15067308_2560_1440_30fps.mp4",
+    "tramos_visibles": [
+      [
+        196,
+        209
+      ],
+      [
+        211,
+        211
+      ],
+      [
+        218,
+        227
+      ]
+    ],
+    "ruta_video_procesado": "S_ProyectoCV-video_procesado_Manuel.mp4",
+    "marca_modelo_confianza_suficiente": false,
+    "archivo_json_cv": "S_ProyectoCV-1_vision_crudo_Manuel.json"
+  }
+]
